@@ -35,11 +35,7 @@ I am a data professional focused on **driving business revenue** through predict
 
 ---
 
-## 📊 GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=divyanshuyadav715-ship-it&show_icons=true&theme=radical" alt="GitHub Stats" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshuyadav715-ship-it&layout=compact&theme=radical" alt="Top Languages" width="48%">
-</p>
+
 
 ---
 📫 **Let's Connect:** I am actively looking for roles in Data Science, Machine Learning, and Product Analytics!
