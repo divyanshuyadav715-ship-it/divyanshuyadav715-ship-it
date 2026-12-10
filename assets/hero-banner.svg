@@ -1,0 +1,60 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#0a192f"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#10b981" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="850" height="220" rx="16" fill="url(#bgGrad)"/>
+  <rect width="850" height="220" rx="16" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="848.5" height="218.5" rx="15.25" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Subtle radial glow accents -->
+  <circle cx="720" cy="40" r="110" fill="#38bdf8" fill-opacity="0.06"/>
+  <circle cx="140" cy="190" r="95" fill="#10b981" fill-opacity="0.06"/>
+
+  <!-- Quant / Signal waveform accent on right -->
+  <path d="M 555 135 Q 585 95, 615 125 T 675 92 T 735 110 T 798 62" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.55"/>
+  <path d="M 555 150 Q 585 125, 615 142 T 675 118 T 735 128 T 798 90" fill="none" stroke="#10b981" stroke-width="1.4" stroke-dasharray="4 4" stroke-opacity="0.45"/>
+  <circle cx="798" cy="62" r="4" fill="#38bdf8">
+    <animate attributeName="r" values="3.5;6;3.5" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Status Pill -->
+  <rect x="44" y="34" width="326" height="28" rx="14" fill="#0f172a" stroke="#1e3a5f" stroke-width="1"/>
+  <circle cx="62" cy="48" r="4.5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="76" y="52.5" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1" letter-spacing="0.8">VIT BHOPAL '27  •  8.6 CGPA  •  AI &amp; ML</text>
+
+  <!-- Main Heading -->
+  <text x="44" y="106" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="40" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.6">Divyanshu Yadav</text>
+
+  <!-- Role Subtitle -->
+  <text x="44" y="138" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#e2e8f0">AI &amp; ML Systems Engineer  •  Distributed Inference  •  Quant &amp; Conformal ML</text>
+
+  <!-- Tagline -->
+  <text x="44" y="168" font-family="Consolas, SFMono-Regular, monospace" font-size="12.5" fill="#94a3b8">&gt; Bridging machine learning theory with low-latency FastAPI, Redis &amp; PyTorch systems</text>
+
+  <!-- Animated bottom accent line -->
+  <rect x="44" y="192" width="762" height="2" rx="1" fill="url(#accentLine)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

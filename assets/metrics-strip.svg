@@ -1,0 +1,27 @@
+<svg width="850" height="132" viewBox="0 0 850 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="850" height="132" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Card 1: InferX -->
+  <rect x="16" y="16" width="194" height="100" rx="10" fill="#111a2e" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="30" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="0.8">INFERX GATEWAY</text>
+  <text x="30" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">309 RPS</text>
+  <text x="30" y="96" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">185ms p95 • 0.00% err</text>
+
+  <!-- Card 2: Yubi CQR -->
+  <rect x="224" y="16" width="194" height="100" rx="10" fill="#111a2e" stroke="#134e4a" stroke-width="1"/>
+  <text x="238" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#34d399" letter-spacing="0.8">CONFORMAL PRICER</text>
+  <text x="238" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">29.4k/sec</text>
+  <text x="238" y="96" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">90.89% cov • 0.0081 ECE</text>
+
+  <!-- Card 3: SynthMarket -->
+  <rect x="432" y="16" width="194" height="100" rx="10" fill="#111a2e" stroke="#312e81" stroke-width="1"/>
+  <text x="446" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#a78bfa" letter-spacing="0.8">SYNTHMARKET RL</text>
+  <text x="446" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">1.29 Sharpe</text>
+  <text x="446" y="96" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">17.7% ret • &lt;5ms PPO</text>
+
+  <!-- Card 4: DSA & Community -->
+  <rect x="640" y="16" width="194" height="100" rx="10" fill="#111a2e" stroke="#78350f" stroke-width="1"/>
+  <text x="654" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fbbf24" letter-spacing="0.8">DSA &amp; LEADERSHIP</text>
+  <text x="654" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">200+ LC</text>
+  <text x="654" y="96" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">C++ DSA • 50+ AI events</text>
+</svg>

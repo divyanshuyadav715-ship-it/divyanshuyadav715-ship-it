@@ -1,0 +1,33 @@
+<svg width="850" height="156" viewBox="0 0 850 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="850" height="156" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Pillar 1 -->
+  <rect x="16" y="16" width="260" height="124" rx="10" fill="#101829" stroke="#1e293b" stroke-width="1"/>
+  <text x="30" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#38bdf8">01  ML &amp; QUANT MODELING</text>
+  <text x="30" y="64" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• PyTorch  • XGBoost  • SciPy</text>
+  <text x="30" y="86" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Scikit-Learn  • Pandas/NumPy</text>
+  <text x="30" y="108" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Conformal CQR  • GANs &amp; PPO RL</text>
+  <text x="30" y="128" font-family="Consolas, monospace" font-size="10.5" fill="#64748b">DCF Math • Nelson-Siegel • SMOTE</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 281 78 L 292 78" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Pillar 2 -->
+  <rect x="295" y="16" width="260" height="124" rx="10" fill="#101829" stroke="#1e293b" stroke-width="1"/>
+  <text x="309" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#34d399">02  SYSTEMS &amp; SERVING</text>
+  <text x="309" y="64" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• FastAPI  • Asyncio Batching</text>
+  <text x="309" y="86" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Redis Streams &amp; Pub/Sub</text>
+  <text x="309" y="108" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Docker  • Locust Load Tests</text>
+  <text x="309" y="128" font-family="Consolas, monospace" font-size="10.5" fill="#64748b">C++ • Python • AWS • Pytest</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 560 78 L 571 78" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Pillar 3 -->
+  <rect x="574" y="16" width="260" height="124" rx="10" fill="#101829" stroke="#1e293b" stroke-width="1"/>
+  <text x="588" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#a78bfa">03  DATA, SQL &amp; INTERFACES</text>
+  <text x="588" y="64" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• PostgreSQL  • MySQL  • SQLite</text>
+  <text x="588" y="86" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Streamlit  • Plotly  • React</text>
+  <text x="588" y="108" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Tailwind CSS  • Vite  • Git</text>
+  <text x="588" y="128" font-family="Consolas, monospace" font-size="10.5" fill="#64748b">CTEs • Window Funcs • BI Dashboards</text>
+</svg>
