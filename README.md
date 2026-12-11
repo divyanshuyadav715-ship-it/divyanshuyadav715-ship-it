@@ -112,7 +112,7 @@ I'm **Divyanshu Yadav**, a **B.Tech Computer Science (AI & ML)** undergraduate a
 - **Problem Solving:** Solved **200+ DSA problems** on [LeetCode](https://leetcode.com/u/divyanshu_1918/) in C++
 - **Leadership:** Managed and coordinated **50+ technical events & workshops** across the VIT Bhopal AI Club
 - **Certifications:** AWS Certificate of Completion (*Cloud Architecture & Fundamentals*) • Coursera *Applied Machine Learning in Python* (Univ. of Michigan) • NPTEL *Cloud Computing* (Govt. of India)
-- **Resume:** [View PDF (`Divyanshu_Yadav_Resume.pdf`)](https://github.com/divyanshuyadav715-ship-it/resume/blob/main/Divyanshu_Yadav_Resume.pdf)
+- **Resume:** [View PDF](https://github.com/divyanshuyadav715-ship-it/resume/blob/main/Divyanshu_Yadav_Resume.pdf) • [Download PDF](https://github.com/divyanshuyadav715-ship-it/resume/raw/main/Divyanshu_Yadav_Resume.pdf)
 
 <div align="center">
   <sub>Built by Divyanshu Yadav • Open to AI/ML Systems, Quantitative Engineering &amp; Backend ML roles</sub>
