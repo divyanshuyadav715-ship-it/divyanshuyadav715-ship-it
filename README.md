@@ -40,7 +40,7 @@ I'm **Divyanshu Yadav**, a **B.Tech Computer Science (AI & ML)** undergraduate a
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/divyanshuyadav715-ship-it/inferx">InferX — Scalable AI Serving Engine</a></h4>
-      <p>Distributed inference gateway decoupling <b>FastAPI</b> from <b>PyTorch ResNet50</b> GPU workers via <b>Redis Streams</b>, Pub/Sub &amp; 10ms dynamic batching.</p>
+      <p>Distributed inference gateway decoupling <b>FastAPI</b> from <b>PyTorch ResNet50</b> GPU workers via <b>Redis Streams</b> &amp; 10ms dynamic batching.</p>
       <p><code>309 RPS</code> • <code>185ms p95</code> • <code>1,000 users</code> • <code>0.00% err</code></p>
       <a href="https://github.com/divyanshuyadav715-ship-it/inferx"><img src="https://img.shields.io/badge/Architecture-Docker_&_Redis-2496ED?style=flat-square&logo=docker&logoColor=white" /></a>
       <a href="https://github.com/divyanshuyadav715-ship-it/inferx"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" /></a>
